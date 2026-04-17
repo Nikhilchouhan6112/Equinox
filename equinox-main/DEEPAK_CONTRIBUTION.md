@@ -1,4 +1,4 @@
-# Deepak's Contribution to Equinox
+# Nikhil's Contribution to Equinox
 
 ## Session: January 26, 2026 (Late Night Session 🌙)
 
